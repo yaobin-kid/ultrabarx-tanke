@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f1ff"/>
+      <stop offset="0.6" stop-color="#bfe4f7"/>
+      <stop offset="1" stop-color="#eaf6ff"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cc7f0"/>
+      <stop offset="1" stop-color="#2f7fd4"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5aa9ec"/>
+      <stop offset="1" stop-color="#2a6fbd"/>
+    </linearGradient>
+    <linearGradient id="turret" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#63b0ee"/>
+      <stop offset="1" stop-color="#3279c4"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ddc80"/>
+      <stop offset="1" stop-color="#63b45c"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1024" height="1024" rx="224" ry="224"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1024" height="1024" fill="url(#sky)"/>
+
+    <!-- 太阳与光晕 -->
+    <circle cx="742" cy="178" r="124" fill="#fff6cf" opacity="0.35"/>
+    <circle cx="742" cy="178" r="76" fill="#fff3b8"/>
+
+    <!-- 云 -->
+    <g fill="#ffffff" opacity="0.82">
+      <circle cx="252" cy="176" r="46"/>
+      <circle cx="318" cy="192" r="34"/>
+      <rect x="206" y="182" width="152" height="46" rx="23"/>
+      <circle cx="586" cy="118" r="30"/>
+      <circle cx="632" cy="130" r="22"/>
+      <rect x="566" y="122" width="92" height="32" rx="16"/>
+    </g>
+
+    <!-- 海面 -->
+    <path d="M0,766 C120,728 250,806 392,776 C534,746 646,808 786,780 C886,760 962,786 1024,766 L1024,1024 L0,1024 Z" fill="url(#sea)"/>
+    <g stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.42">
+      <path d="M92,856 C150,840 208,866 268,856"/>
+      <path d="M660,884 C718,868 776,894 836,884"/>
+      <path d="M320,946 C378,930 436,956 496,946"/>
+      <path d="M760,956 C818,940 876,966 936,956"/>
+    </g>
+
+    <!-- 左侧主岛 -->
+    <ellipse cx="470" cy="806" rx="340" ry="108" fill="#f0dcab"/>
+    <ellipse cx="470" cy="796" rx="304" ry="94" fill="url(#grass)"/>
+    <ellipse cx="446" cy="772" rx="236" ry="60" fill="#a9e08c" opacity="0.55"/>
+
+    <!-- 右侧敌方小岛 -->
+    <ellipse cx="930" cy="838" rx="176" ry="78" fill="#f0dcab"/>
+    <ellipse cx="930" cy="830" rx="150" ry="64" fill="url(#grass)"/>
+    <ellipse cx="916" cy="814" rx="104" ry="38" fill="#a9e08c" opacity="0.55"/>
+
+    <!-- 敌方坦克（红色） -->
+    <ellipse cx="928" cy="800" rx="88" ry="13" fill="#1f3a52" opacity="0.18"/>
+    <g>
+      <!-- 炮管（指向我方） -->
+      <g transform="rotate(172 884 748)">
+        <rect x="884" y="738" width="86" height="22" rx="11" fill="#b8442f" stroke="#7a2f22" stroke-width="6"/>
+      </g>
+      <!-- 履带 -->
+      <rect x="862" y="762" width="132" height="34" rx="17" fill="#3a2620" stroke="#241611" stroke-width="6"/>
+      <g fill="#8e6255">
+        <circle cx="888" cy="779" r="9"/>
+        <circle cx="928" cy="779" r="9"/>
+        <circle cx="966" cy="779" r="9"/>
+      </g>
+      <!-- 车体与炮塔 -->
+      <rect x="858" y="734" width="136" height="32" rx="14" fill="#d9563f" stroke="#7a2f22" stroke-width="6"/>
+      <rect x="890" y="708" width="76" height="38" rx="15" fill="#e5694f" stroke="#7a2f22" stroke-width="6"/>
+      <rect x="958" y="752" width="14" height="12" rx="5" fill="#ffe9a8"/>
+    </g>
+
+    <!-- 主坦克 -->
+    <g transform="translate(66 0) translate(430 700) scale(1.1) translate(-430 -700)">
+      <ellipse cx="420" cy="768" rx="252" ry="28" fill="#1f3a52" opacity="0.18"/>
+
+      <!-- 履带 -->
+      <rect x="206" y="648" width="396" height="116" rx="58" fill="#24303d" stroke="#17232f" stroke-width="10"/>
+      <rect x="230" y="668" width="348" height="76" rx="38" fill="#3c5266"/>
+      <g fill="#c3d3e0" stroke="#24303d" stroke-width="9">
+        <circle cx="288" cy="706" r="28"/>
+        <circle cx="364" cy="706" r="28"/>
+        <circle cx="440" cy="706" r="28"/>
+        <circle cx="516" cy="706" r="28"/>
+      </g>
+      <g fill="#7d93a6">
+        <circle cx="288" cy="706" r="10"/>
+        <circle cx="364" cy="706" r="10"/>
+        <circle cx="440" cy="706" r="10"/>
+        <circle cx="516" cy="706" r="10"/>
+      </g>
+
+      <!-- 车体 -->
+      <rect x="234" y="580" width="344" height="98" rx="30" fill="url(#hull)" stroke="#1f3a52" stroke-width="10"/>
+      <rect x="266" y="608" width="98" height="16" rx="8" fill="#ffa03d"/>
+      <circle cx="552" cy="614" r="14" fill="#ffe9a8" stroke="#1f3a52" stroke-width="6"/>
+
+      <!-- 炮管（后置，置于炮塔下层） -->
+      <g transform="rotate(-30 470 552)">
+        <rect x="448" y="524" width="318" height="56" rx="28" fill="#3d739e" stroke="#1f3a52" stroke-width="10"/>
+        <rect x="686" y="512" width="72" height="80" rx="18" fill="#2b5878" stroke="#1f3a52" stroke-width="10"/>
+      </g>
+
+      <!-- 炮塔 -->
+      <rect x="318" y="494" width="212" height="114" rx="50" fill="url(#turret)" stroke="#1f3a52" stroke-width="10"/>
+      <circle cx="382" cy="540" r="28" fill="#bfe0ff" stroke="#1f3a52" stroke-width="8"/>
+      <circle cx="382" cy="540" r="12" fill="#2f7fd4"/>
+
+      <!-- 炮口火光 -->
+      <path d="M737 336 L754 390 L808 404 L754 418 L737 472 L720 418 L666 404 L720 390 Z" fill="#ffd84d" stroke="#ff9a3d" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <rect x="5" y="5" width="1014" height="1014" rx="220" ry="220" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.55"/>
+</svg>

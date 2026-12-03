@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Tank Battle · 1420×280</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="screen">
+    <canvas id="stage" width="1420" height="280"></canvas>
+
+    <!-- 顶部细条 UI -->
+    <div id="hud" class="hud">
+      <div class="hud-group player-a">
+        <span class="badge">A</span>
+        <span id="hpA" class="hp-icons"></span>
+      </div>
+
+      <div class="hud-group center">
+        <span id="turnTag" class="turn-tag">A's Turn</span>
+        <span id="statusText" class="status-text">Click to start</span>
+      </div>
+
+      <div class="hud-group player-b">
+        <span id="hpB" class="hp-icons"></span>
+        <span class="badge">B</span>
+      </div>
+
+      <div class="hud-group meters">
+        <div class="angle-box">
+          <span class="meter-label">Barrel</span>
+          <span id="angleVal" class="meter-value">35°</span>
+        </div>
+        <div class="power-box">
+          <span class="meter-label">Power</span>
+          <div class="power-track">
+            <div id="powerFill" class="power-fill"></div>
+          </div>
+          <span id="powerVal" class="meter-value">0%</span>
+        </div>
+      </div>
+
+      <div class="hud-group meta">
+        <span id="levelTag" class="level-tag">Level 1</span>
+        <span id="scoreTag" class="score-tag">0 : 0</span>
+        <button id="btnMute" class="icon-btn" title="Mute (M)">🔊</button>
+        <button id="btnPause" class="icon-btn" title="Pause (P)">⏸</button>
+      </div>
+    </div>
+
+    <!-- 提示气泡 -->
+    <div id="banner" class="banner hidden"></div>
+
+    <!-- 开始 / 暂停 / 结算覆盖层 -->
+    <div id="overlay" class="overlay">
+      <div class="panel">
+        <h1 id="ovTitle">Tank Battle</h1>
+        <p id="ovDesc" class="ov-desc">
+          ↑↓ Aim barrel · ←→ Move tank · Space Fire<br />
+          You drive Tank A against CPU Tank B; the power bar sweeps automatically, press Space to lock the power
+        </p>
+        <div class="ov-actions">
+          <button id="btnPrimary" class="big-btn">Start Game</button>
+          <button id="btnSecondary" class="big-btn ghost hidden">Restart Round</button>
+        </div>
+        <p class="ov-foot">P / Esc Pause · M Mute · R Restart</p>
+      </div>
+    </div>
+
+    <!-- 底部操作提示 -->
+    <div id="hint" class="hint">↑↓ Barrel · ←→ Move · Space Fire · P Pause · M Mute · R Restart</div>
+
+    <!-- 触屏操作（仅触摸设备显示） -->
+    <div id="touchUI" class="touch-ui hidden">
+      <div class="tgroup">
+        <button class="tbtn" data-key="left" title="Back">◀</button>
+        <button class="tbtn" data-key="right" title="Forward">▶</button>
+      </div>
+      <div class="tgroup">
+        <button class="tbtn" data-key="up" title="Raise Barrel">▲</button>
+        <button class="tbtn" data-key="down" title="Lower Barrel">▼</button>
+        <button class="tbtn fire" data-key="fire" title="Fire">Fire</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

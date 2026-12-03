@@ -1,0 +1,22 @@
+# 构建产物
+android/build/
+android/.gradle/
+*.apk
+*.aab
+
+# 依赖（由 build.ps1 自动下载）
+android/libs/
+
+# 签名凭据（绝不提交）
+android/signing.properties
+*.keystore
+*.jks
+*.p12
+
+# 本地开发缓存
+.screenshots/
+.trae-html-share-packages/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
