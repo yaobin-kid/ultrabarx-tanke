@@ -1,4 +1,4 @@
-﻿# 使用本机 Android SDK + Android Studio JBR / JDK8 构建坦克大战 WebView 插件 APK（无 Gradle）
+﻿﻿# 使用本机 Android SDK + Android Studio JBR / JDK8 构建坦克大战 WebView 插件 APK（无 Gradle）
 # 用法: powershell -ExecutionPolicy Bypass -File android\build.ps1 [-Install] [-Clean]
 param(
   [switch]$Install,
