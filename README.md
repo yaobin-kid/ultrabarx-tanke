@@ -61,7 +61,7 @@ powershell -ExecutionPolicy Bypass -File android\build.ps1
 powershell -ExecutionPolicy Bypass -File android\build.ps1 -Install
 ```
 
-The output APK is written to `android/build/TankBattle-1.0.0.apk`. Dependencies
+The output APK is written to `android/build/TankBattle-1.0.1.apk`. Dependencies
 listed in `android/build.ps1` are downloaded automatically into `android/libs/`
 on the first run.
 

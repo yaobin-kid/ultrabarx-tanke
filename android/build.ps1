@@ -102,7 +102,7 @@ $Unsigned = Join-Path $Out "unsigned.apk"
   -A $Assets `
   $CompiledRes `
   --min-sdk-version 21 --target-sdk-version 34 `
-  --version-code 1 --version-name 1.0.0
+  --version-code 2 --version-name 1.0.1
 if ($LASTEXITCODE -ne 0) { throw "aapt2 link 失败" }
 
 & (Join-Path $JBR "bin\jar.exe") uf $Unsigned -C $Dex .
@@ -113,7 +113,7 @@ $Aligned = Join-Path $Out "aligned.apk"
 & (Join-Path $AAPT2_BT "zipalign.exe") -f 4 $Unsigned $Aligned
 if ($LASTEXITCODE -ne 0) { throw "zipalign 失败" }
 
-$Apk = Join-Path $Out "TankBattle-1.0.0.apk"
+$Apk = Join-Path $Out "TankBattle-1.0.1.apk"
 if ($SignCfg) {
   Write-Host "  使用正式签名: $($SignCfg.storeFile)"
   & (Join-Path $AAPT2_BT "apksigner.bat") sign `

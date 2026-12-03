@@ -45,13 +45,11 @@ PRIVACY
 Tank Battle collects no personal data. See the privacy policy in the repository
 for details.
 
-## What's new (version 1.0.0)
+## What's new (version 1.0.1)
 
-- First public release
-- 20 campaign levels with three-hit tank combat
-- New launcher icon and English interface
-- Recorded cannon and impact sound effects
-- Ultrabar knob-module support
+- Redesigned launcher icon: larger, bolder tank artwork that stays sharp at any icon size
+- Single high-resolution icon asset for consistent rendering on every screen density
+- English interface and recorded cannon / impact sound effects
 
 ## Keywords / tags
 
