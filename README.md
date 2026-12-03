@@ -41,7 +41,7 @@ android/                                   Native WebView wrapper + Ultrabar plu
   ModuleBridge.java                        Native -> JS event bridge
   UltrabarPluginService.java               Ultrabar plugin registration (KNOB_KEY)
   AndroidManifest.xml                      Package: com.tank.game
-  res/mipmap-*/ic_launcher.png             Launcher icons
+  res/mipmap-nodpi/ic_launcher.png         Single 512px launcher icon (all densities)
   build.ps1                                SDK-only build script (no Gradle)
 ```
 
